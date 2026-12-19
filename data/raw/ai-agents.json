@@ -675,5 +675,53 @@
       "https://openai.github.io/openai-agents-python/"
     ],
     "notes": "Educational only; OpenAI points production users to openai/openai-agents-python. No GitHub Releases; last push ~Apr 2026."
+  },
+  {
+    "id": "orkas-ai-orkas",
+    "name": "Orkas",
+    "owner": "Orkas-AI",
+    "repo": "Orkas",
+    "githubUrl": "https://github.com/Orkas-AI/Orkas",
+    "homepage": "https://orkas.ai/agents/commander/?source=gh_airepodir",
+    "description": "Open-source, local-first multi-agent desktop workspace",
+    "editorialSummary": "Orkas is an open-source, local-first desktop workspace where Commander coordinates specialist agents across research, documents and app-building tasks. It can use supported model providers and local coding agents while keeping project files and deliverables on the device by default.",
+    "whyCare": "A desktop option for engineers who want to hand a goal to several agents and inspect the files they produce in a shared project workspace.",
+    "primaryCategory": "ai-agents",
+    "secondaryCategories": [
+      "local-ai"
+    ],
+    "tags": [
+      "multi-agent",
+      "desktop",
+      "local-first",
+      "workflows"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "stars": 6435,
+    "forks": 431,
+    "latestCommitAt": "2026-12-18T22:48:00Z",
+    "latestRelease": "v2026.12.11",
+    "archived": false,
+    "maintenance": "active",
+    "selfHostable": true,
+    "localOfflineCapable": true,
+    "audience": [
+      "engineers",
+      "hobbyists"
+    ],
+    "difficulty": "beginner",
+    "documentationQuality": "good",
+    "demoAvailable": false,
+    "featured": false,
+    "emerging": false,
+    "historicallySignificant": false,
+    "dateLastVerified": "2026-12-19",
+    "sources": [
+      "https://github.com/Orkas-AI/Orkas",
+      "https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.11",
+      "https://orkas.ai/agents/commander/?source=gh_airepodir"
+    ],
+    "notes": "Local project handling and compatible local model endpoints are supported. Remote model providers and optional hosted, shared-project, or publishing services require a network and can carry their own charges."
   }
 ]
